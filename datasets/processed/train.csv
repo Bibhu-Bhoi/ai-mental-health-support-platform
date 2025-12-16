@@ -1,0 +1,11 @@
+text,emotion,risk_label
+"I can't see any reason to keep going, everything feels pointless.",sadness,2
+"I'm tired of pretending I'm okay when I'm breaking inside.",sadness,2
+"Things are hard, but I am trying to stay hopeful.",anxiety,1
+"I feel so anxious about college exams.",anxiety,1
+"I hate myself and I feel useless.",sadness,2
+"I'm angry at everyone, no one understands me.",anger,1
+"Today was actually a bit better, I talked to a friend.",joy,0
+"I'm really happy today, my friends supported me.",joy,0
+"I'm okay I guess, just a little tired.",neutral,0
+"Everything is fine, just a normal day.",neutral,0

@@ -1,0 +1,6 @@
+id,text,emotion,source
+1,"I am extremely happy with my results!",joy,emotion_corpus
+2,"I feel broken and alone.",sadness,emotion_corpus
+3,"I'm worried about my future and career.",anxiety,emotion_corpus
+4,"Everything is fine, just a normal day.",neutral,emotion_corpus
+5,"I'm so frustrated by these constant arguments.",anger,emotion_corpus

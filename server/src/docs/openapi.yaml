@@ -1,0 +1,17 @@
+openapi: 3.0.0
+info:
+  title: AI Mental Health & Emotional Support Platform API
+  version: 1.0.0
+paths:
+  /api/auth/login:
+    post:
+      summary: Login
+      responses:
+        '200':
+          description: OK
+  /api/chat/send:
+    post:
+      summary: Send chat message
+      responses:
+        '200':
+          description: OK

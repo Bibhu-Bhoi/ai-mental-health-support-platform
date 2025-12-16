@@ -1,0 +1,13 @@
+@startuml
+skinparam style strictuml
+
+node "Client (React + Tailwind)" as Client
+node "Backend API (Node.js + Express)" as Backend
+node "AI Service (FastAPI + Python)" as AI
+database "MongoDB Atlas" as DB
+
+Client --> Backend : HTTPS /api/*
+Backend --> AI : HTTP /api/v1/analyze-text\n/analyze-journal\n/score-test
+Backend --> DB : Mongoose (User, ChatMessage,\nMoodLog, TestResult, RiskAlert)
+AI --> DB : (optional future) store ML logs
+@enduml

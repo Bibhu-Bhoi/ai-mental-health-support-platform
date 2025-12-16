@@ -1,0 +1,6 @@
+id,text,emotion,risk_label,source
+1,"I feel so anxious about college exams.",anxiety,1,chat
+2,"I'm really happy today, my friends supported me.",joy,0,chat
+3,"I hate myself and I feel useless.",sadness,2,chat
+4,"I'm angry at everyone, no one understands me.",anger,1,chat
+5,"I'm okay I guess, just a little tired.",neutral,0,chat

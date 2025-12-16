@@ -1,0 +1,6 @@
+text,emotion,risk_label
+"I don't want to wake up tomorrow.",sadness,2
+"College is stressful but I'm trying my best.",anxiety,1
+"Honestly I'm feeling okay these days.",neutral,0
+"My friends made me laugh a lot today.",joy,0
+"I keep getting angry at small things.",anger,1

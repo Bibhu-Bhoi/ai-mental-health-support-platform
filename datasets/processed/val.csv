@@ -1,0 +1,5 @@
+text,emotion,risk_label
+"I feel broken and alone.",sadness,2
+"I'm worried about my future and career.",anxiety,1
+"I'm so frustrated by these constant arguments.",anger,1
+"I feel a bit better after talking to my counselor.",joy,0
